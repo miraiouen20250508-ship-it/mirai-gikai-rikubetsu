@@ -1,22 +1,22 @@
 @import "tailwindcss";
 
 /*
- * みらい議会＠伊勢原市 テーマ
+ * みらい議会＠陸別町 テーマ
  * フォークガイドラインにより本家の primary カラー（#2aa693 等）は使わず、
- * 大山の山並みをイメージした濃紺と、鳥居の朱をアクセントにする。
+ * しばれる夜空の濃紺と、オーロラの緑・雪明かりの琥珀をアクセントにする。
  * 文字色・背景色は十分なコントラスト（本文 12:1 以上）を確保し、
  * 状態表示は色だけに頼らず記号・文字でも示す。
  */
 :root {
-  --primary: #1d4e89;
-  --primary-accent: #143a66;
-  --accent: #a63d00;
-  --gradient-start: #7fb2dd;
-  --gradient-end: #dcebf7;
+  --primary: #173a5e;
+  --primary-accent: #0f2c47;
+  --accent: #8a4b00;
+  --gradient-start: #6fae9f;
+  --gradient-end: #e3efe9;
   --text: #1a1a1a;
   --text-muted: #3f4750;
   --surface: #ffffff;
-  --surface-muted: #eef3f8;
+  --surface-muted: #edf3f1;
   --border: #8a97a5;
 }
 

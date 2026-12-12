@@ -10,20 +10,20 @@ export default async function HomePage() {
       <section className="hero">
         <h1>{SITE_NAME}</h1>
         <p className="hero-lead">
-          伊勢原市議会の{data.fiscalYearLabel}の全会期について、議案・審議結果と
+          陸別町議会の{data.fiscalYearLabel}の全会期について、議案・審議結果と
           一般質問を、公式資料をもとに会期ごとにまとめています。
         </p>
         <p className="disclaimer">{DISCLAIMER}</p>
         <figure className="hero-figure">
           <Image
             src="/img/hero_background.png"
-            alt="大山と阿夫利神社の参道、伊勢原の田園を描いた水彩風イラスト"
+            alt="雪原と銀河の森天文台、オーロラと星空、乳牛を描いた水彩風イラスト"
             width={1600}
             height={533}
             priority
           />
           <figcaption>
-            大山と参道、田園のイメージ。AIが生成した画像です（実写ではありません）。
+            雪原と天文台、オーロラのイメージ。AIが生成した画像です（実写ではありません）。
           </figcaption>
         </figure>
       </section>
@@ -77,7 +77,7 @@ export default async function HomePage() {
         </ul>
         <p>
           公式サイトに載っていない賛否や問答は推測で書いていません。
-          議員ごとの賛否は、議会だよりで公式公表され確認できた範囲のみ掲載しています。
+          議員ごとの賛否一覧は公式公表が確認できないため賛否表は作らず、討論・質疑と結果から意見の分かれを追える形にしています。
         </p>
       </section>
     </>

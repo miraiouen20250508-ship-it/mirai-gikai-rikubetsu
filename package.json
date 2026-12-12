@@ -1,8 +1,8 @@
 {
-  "name": "mirai-gikai-isehara",
+  "name": "mirai-gikai-rikubetsu",
   "version": "1.0.0",
   "private": true,
-  "description": "みらい議会＠伊勢原市（非公式フォーク）",
+  "description": "みらい議会＠陸別町（非公式フォーク）",
   "scripts": {
     "dev": "pnpm --filter web dev",
     "build": "pnpm --filter web build",

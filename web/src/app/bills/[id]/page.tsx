@@ -87,7 +87,7 @@ export default async function BillPage({
 
       {bill.sourceUrl ? (
         <p className="source-link">
-          出典：<a href={bill.sourceUrl}>伊勢原市議会 公式資料</a>
+          出典：<a href={bill.sourceUrl}>陸別町議会 公式資料</a>
         </p>
       ) : null}
       <p className="section-note">

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="大山のマーク">
-  <path d="M4 38 L24 10 L44 38 Z" fill="#1d4e89"/>
-  <path d="M18 38 L24 26 L30 38 Z" fill="#ffffff"/>
-  <rect x="21.5" y="34" width="5" height="8" fill="#a63d00"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="天文台ドームと星のマーク">
+  <path d="M24 4 L26 10 L32 10 L27 14 L29 20 L24 16 L19 20 L21 14 L16 10 L22 10 Z" fill="#8a4b00"/>
+  <path d="M10 34 A14 14 0 0 1 38 34 Z" fill="#173a5e"/>
+  <rect x="8" y="34" width="32" height="5" fill="#173a5e"/>
 </svg>

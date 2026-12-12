@@ -9,7 +9,7 @@ export function SiteFooter() {
         <p className="footer-name">{SITE_NAME}</p>
         <p>{DISCLAIMER}</p>
         <p>
-          掲載内容は伊勢原市議会公式サイト等の公式資料をもとにした要約です。
+          掲載内容は陸別町議会公式サイト等の公式資料をもとにした要約です。
           正確さは公式資料が優先します。AIインタビュー・AIチャット等の
           AI機能は提供していません。
         </p>
@@ -32,7 +32,7 @@ export function SiteFooter() {
             </li>
             <li>
               <a href={EXTERNAL_LINKS.OFFICIAL_COUNCIL}>
-                伊勢原市議会 公式サイト
+                陸別町議会 公式サイト
               </a>
             </li>
             <li>

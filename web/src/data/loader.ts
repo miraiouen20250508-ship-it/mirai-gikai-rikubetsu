@@ -26,7 +26,7 @@ export async function getSiteData(): Promise<SiteData> {
     const { neon } = await import("@neondatabase/serverless");
     const sql = neon(databaseUrl);
     const rows = (await sql`
-      SELECT data FROM site_data WHERE id = 'isehara' LIMIT 1
+      SELECT data FROM site_data WHERE id = 'rikubetsu' LIMIT 1
     `) as { data: SiteData }[];
     if (rows.length > 0 && rows[0].data?.sessions) {
       cached = rows[0].data;

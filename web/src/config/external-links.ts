@@ -19,7 +19,7 @@ export const EXTERNAL_LINKS = {
   FAQ: "/about",
   /** 紹介ページはサイト内の「このサイトについて」 */
   ABOUT: "/about",
-  /** 伊勢原市議会 公式サイト */
+  /** 陸別町議会 公式サイト */
   OFFICIAL_COUNCIL: OFFICIAL_COUNCIL_URL,
   /** このフォーク自身のソースコード（AGPL-3.0 第13条） */
   GITHUB_REPO,

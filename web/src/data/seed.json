@@ -1,1550 +1,1065 @@
 {
  "fiscalYearLabel": "令和8年度",
- "yearOverview": "令和8年度の伊勢原市議会は、1月臨時会に始まり、3月・6月・9月・12月の定例会が開かれています（12月定例会は会期中）。令和9年3月定例会は日程未公表のため開催予定としてのみ触れています。\n1月臨時会では物価高騰対策の補正予算（6億2,264万9千円追加）を審議。3月定例会では一般会計402億1,700万円と過去最大の当初予算を、総括質疑と予算審査を経て審議しました。6月定例会では条例改正・補正予算・意見書・陳情を、9月定例会では令和7年度決算6件の認定（一般会計決算は歳入435億3,410万円／歳出416億5,618万円、賛成17・反対1で認定）を審議し、9月29日には勝又澄子議員の辞職が許可されて現員19人となりました。\n一般質問は3月15人・6月16人・9月15人が行い、12月は16人が予定されています。議員ごとの賛否は議会だよりで公式公表されていますが、本サイトでは確実に確認できた数値のみを掲載し、公式にない賛否や問答は推測で書いていません。",
+ "yearOverview": "令和8年度の陸別町議会は、定例会4回（3月・6月・9月・12月）と臨時会5回（1月・4月・5月・10月・11月）の計9会期が開かれました。令和9年3月定例会は開催予定としてのみ触れています。\n3月定例会では一般会計55億1,110万5千円（前年度当初比11.1%増と報道）の当初予算を審議。9月定例会では令和7年度決算7件を認定し、7月の水道漏水対応の専決処分やCT装置の取得も審議しました。議案等は計86件で、否決・不認定は確認できていません。\n一般質問は延べ14人。議員ごとの賛否一覧は公式公表が確認できないため賛否表は作らず、討論・質疑と結果から意見の分かれを追える形にしています。公式にない賛否や問答は推測で書いていません。",
  "sessions": [
   {
-   "id": "2026-01-extra",
-   "name": "令和8年1月臨時会",
+   "id": "2026-01-23-temp1",
+   "name": "令和8年第1回臨時会",
    "type": "臨時会",
-   "startDate": "2026-01-27",
-   "endDate": "2026-01-27",
    "status": "held",
-   "overview": "1日間。物価高騰対策の補正予算等3件を審議し、承認・可決・報告。",
+   "overview": "令和7年度一般会計補正予算の専決処分承認と補正予算第6号（7,267万円追加し51億553万円）等3件を審議。",
    "bills": [
     {
-     "id": "2026-01-extra-1",
-     "number": "承認第1号",
-     "title": "専決処分の承認について（令和7年度伊勢原市一般会計補正予算（第5号））",
+     "id": "2026-01-23-temp1-1",
+     "number": "議案第1号",
+     "title": "専決処分の承認を求めることについて（令和7年度一般会計補正予算第5号）",
      "result": "承認",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012000089/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/25917/R08-01-1.pdf"
     },
     {
-     "id": "2026-01-extra-2",
-     "number": "議案第1号",
-     "title": "令和7年度伊勢原市一般会計補正予算（第6号）",
+     "id": "2026-01-23-temp1-2",
+     "number": "議案第2号",
+     "title": "令和7年度陸別町一般会計補正予算（第6号）",
      "result": "可決",
      "detailStatus": "pending",
-     "summary": "既定予算に6億2,264万9千円を追加し総額431億7,858万7千円とする補正（議会運営委員会会議録の説明）。国の物価高騰対応重点支援地方創生臨時交付金を活用した生活者・事業者支援が中心と市長記者会見で説明された。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012000089/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/25917/R08-01-1.pdf"
     },
     {
-     "id": "2026-01-extra-3",
-     "number": "報告第1号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
+     "id": "2026-01-23-temp1-3",
+     "number": "議案第3号",
+     "title": "令和7年度陸別町簡易水道事業会計補正予算（第3号）",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012000089/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/25917/R08-01-1.pdf"
     }
    ],
    "questions": [],
+   "startDate": "2026-01-23",
+   "endDate": "2026-01-23",
    "sourceUrls": [
-    "https://www.city.isehara.kanagawa.jp/gikai/docs/2025121800030/"
+    "https://www.rikubetsu.jp/file/contents/3548/25917/R08-01-1.pdf"
    ]
   },
   {
    "id": "2026-03-regular",
    "name": "令和8年3月定例会",
    "type": "定例会",
-   "startDate": "2026-02-17",
-   "endDate": "2026-03-23",
    "status": "held",
-   "overview": "35日間。施政方針・予算編成大綱、総括質疑（代表質疑に相当する会派代表の質疑）、予算審査、一般質問15人。当初予算は一般会計402億1,700万円で過去最大。議員提出の意見書1件を含む27件を可決・同意。勝又澄子議員は欠席が続いた（会議録名簿）。",
+   "overview": "令和8年度当初予算（一般会計55億1,110万5千円、前年度当初比11.1%増と報道）を中心に25件を審議。一般質問3人。",
    "bills": [
     {
      "id": "2026-03-regular-1",
-     "number": "議員提出議案第1号",
-     "title": "中東情勢の早期収拾と国際社会の安定に向けた取組及び市民生活への影響緩和を求める意見書",
+     "number": "議案第4号",
+     "title": "陸別町公の施設に係る指定管理者の指定について",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-2",
-     "number": "議案第2号",
-     "title": "令和8年度伊勢原市一般会計予算",
+     "number": "議案第5号",
+     "title": "町道路線の認定について",
      "result": "可決",
      "detailStatus": "pending",
-     "summary": "一般会計402億1,700万円（前年度比7億7,200万円増、初の400億円台で過去最大）。全6会計668億9,500万円。施政方針・予算編成大綱と総括質疑、予算審査委員会を経て可決。",
-     "discussion": "議会だより第223号に会派代表の反対・賛成討論要旨と議員別審議状況を掲載。反対討論では財政調整基金・福祉・教育水準等への懸念、賛成討論では重点事業と将来への投資等が述べられた（要旨は同号3面）。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-3",
-     "number": "議案第3号",
-     "title": "令和8年度伊勢原市国民健康保険事業特別会計予算",
+     "number": "議案第6号",
+     "title": "陸別町過疎地域持続的発展市町村計画の策定について",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-4",
-     "number": "議案第4号",
-     "title": "令和8年度伊勢原市用地取得事業特別会計予算",
+     "number": "議案第7号",
+     "title": "令和7年度陸別町一般会計補正予算（第7号）",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-5",
-     "number": "議案第5号",
-     "title": "令和8年度伊勢原市介護保険事業特別会計予算",
+     "number": "議案第8号",
+     "title": "令和7年度陸別町国民健康保険事業勘定特別会計補正予算（第2号）",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-6",
-     "number": "議案第6号",
-     "title": "令和8年度伊勢原市後期高齢者医療事業特別会計予算",
+     "number": "議案第9号",
+     "title": "令和7年度陸別町国民健康保険直営診療施設勘定特別会計補正予算（第3号）",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-7",
-     "number": "議案第7号",
-     "title": "令和8年度伊勢原市公共下水道事業会計予算",
+     "number": "議案第10号",
+     "title": "令和7年度陸別町介護保険事業勘定特別会計補正予算（第3号）",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-8",
-     "number": "議案第8号",
-     "title": "伊勢原市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+     "number": "議案第11号",
+     "title": "令和7年度陸別町後期高齢者医療特別会計補正予算（第2号）",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-9",
-     "number": "議案第9号",
-     "title": "伊勢原市職員の旅費に関する条例等の一部を改正する条例について",
+     "number": "議案第12号",
+     "title": "令和7年度陸別町簡易水道事業会計補正予算（第4号）",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-10",
-     "number": "議案第10号",
-     "title": "伊勢原市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+     "number": "議案第13号",
+     "title": "令和7年度陸別町公共下水道事業会計補正予算（第3号）",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-11",
-     "number": "議案第11号",
-     "title": "伊勢原市印鑑条例の一部を改正する条例について",
+     "number": "議案第14号",
+     "title": "陸別町暴力団排除条例の一部を改正する条例",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-12",
-     "number": "議案第12号",
-     "title": "伊勢原市介護保険条例の一部を改正する条例について",
+     "number": "議案第15号",
+     "title": "陸別町火入れに関する条例の一部を改正する条例",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-13",
-     "number": "議案第13号",
-     "title": "伊勢原市国民健康保険税条例の一部を改正する条例について",
+     "number": "議案第16号",
+     "title": "陸別町簡易水道事業給水条例の一部を改正する条例",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-14",
-     "number": "議案第14号",
-     "title": "伊勢原市家庭的保育事業等の設備及び運営に関する基準を定める条例及び伊勢原市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "number": "議案第17号",
+     "title": "陸別町公共下水道条例の一部を改正する条例",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-15",
-     "number": "議案第15号",
-     "title": "伊勢原市児童館条例の一部を改正する条例について",
+     "number": "議案第18号",
+     "title": "陸別町乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-16",
-     "number": "議案第16号",
-     "title": "伊勢原市火災予防条例の一部を改正する条例について",
+     "number": "議案第19号",
+     "title": "陸別町特定乳児等通園支援事業の運営に関する基準を定める条例",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-17",
-     "number": "議案第17号",
-     "title": "令和7年度伊勢原市一般会計補正予算（第7号）",
+     "number": "議案第20号",
+     "title": "陸別町行政手続条例の一部を改正する条例",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     },
     {
      "id": "2026-03-regular-18",
-     "number": "議案第18号",
-     "title": "令和7年度伊勢原市国民健康保険事業特別会計補正予算（第2号）",
+     "number": "議案第21号",
+     "title": "令和8年度陸別町一般会計予算",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf",
+     "summary": "一般会計当初予算55億1,110万5千円。前年度当初比5億4,882万8千円増（報道では11.1%増、全会計70億4,400万円で9.8%増）。経常経費約28億円、臨時・投資的経費約27億円。",
+     "discussion": "質疑では生成AI利用料の形態等が問われた。議員別賛否は公式公表が確認できないため、賛否の内訳は掲載していない。"
     },
     {
      "id": "2026-03-regular-19",
-     "number": "議案第19号",
-     "title": "令和7年度伊勢原市用地取得事業特別会計補正予算（第1号）",
+     "number": "議案第22号",
+     "title": "令和8年度陸別町国民健康保険事業勘定特別会計予算",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf",
+     "summary": "令和8年度特別・事業会計当初予算。国保事業3億2,008万6千円、国保診療施設3億7,621万1千円、介護3億13万1千円、後期高齢者6,342万4千円、簡易水道・下水道は事業費用と資本的支出を計上。"
     },
     {
      "id": "2026-03-regular-20",
-     "number": "議案第20号",
-     "title": "令和7年度伊勢原市介護保険事業特別会計補正予算（第2号）",
+     "number": "議案第23号",
+     "title": "令和8年度陸別町国民健康保険直営診療施設勘定特別会計予算",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf",
+     "summary": "令和8年度特別・事業会計当初予算。国保事業3億2,008万6千円、国保診療施設3億7,621万1千円、介護3億13万1千円、後期高齢者6,342万4千円、簡易水道・下水道は事業費用と資本的支出を計上。"
     },
     {
      "id": "2026-03-regular-21",
-     "number": "議案第21号",
-     "title": "令和7年度伊勢原市後期高齢者医療事業特別会計補正予算（第3号）",
+     "number": "議案第24号",
+     "title": "令和8年度陸別町介護保険事業勘定特別会計予算",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf",
+     "summary": "令和8年度特別・事業会計当初予算。国保事業3億2,008万6千円、国保診療施設3億7,621万1千円、介護3億13万1千円、後期高齢者6,342万4千円、簡易水道・下水道は事業費用と資本的支出を計上。"
     },
     {
      "id": "2026-03-regular-22",
-     "number": "議案第22号",
-     "title": "令和7年度伊勢原市公共下水道事業会計補正予算（第2号）",
+     "number": "議案第25号",
+     "title": "令和8年度陸別町後期高齢者医療特別会計予算",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf",
+     "summary": "令和8年度特別・事業会計当初予算。国保事業3億2,008万6千円、国保診療施設3億7,621万1千円、介護3億13万1千円、後期高齢者6,342万4千円、簡易水道・下水道は事業費用と資本的支出を計上。"
     },
     {
      "id": "2026-03-regular-23",
-     "number": "議案第23号",
-     "title": "不動産（建物）の譲与について",
+     "number": "議案第26号",
+     "title": "令和8年度陸別町簡易水道事業会計予算",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf",
+     "summary": "令和8年度特別・事業会計当初予算。国保事業3億2,008万6千円、国保診療施設3億7,621万1千円、介護3億13万1千円、後期高齢者6,342万4千円、簡易水道・下水道は事業費用と資本的支出を計上。"
     },
     {
      "id": "2026-03-regular-24",
-     "number": "議案第24号",
-     "title": "不動産（建物）の譲与について",
+     "number": "議案第27号",
+     "title": "令和8年度陸別町公共下水道事業会計予算",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf",
+     "summary": "令和8年度特別・事業会計当初予算。国保事業3億2,008万6千円、国保診療施設3億7,621万1千円、介護3億13万1千円、後期高齢者6,342万4千円、簡易水道・下水道は事業費用と資本的支出を計上。"
     },
     {
      "id": "2026-03-regular-25",
-     "number": "議案第25号",
-     "title": "市道の廃止について",
+     "number": "発議案1",
+     "title": "議員の派遣について",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
-    },
-    {
-     "id": "2026-03-regular-26",
-     "number": "議案第26号",
-     "title": "市道の認定について",
-     "result": "可決",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
-    },
-    {
-     "id": "2026-03-regular-27",
-     "number": "議案第27号",
-     "title": "伊勢原市教育委員会教育長の任命について",
-     "result": "同意",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
     }
    ],
    "questions": [
     {
-     "member": "今野康敏",
-     "topic": "1 子どもたちの読書習慣の形成について／2 日向地区における森林火災の原因と対応及び今後の課題について",
-     "questionSummary": "1 子どもたちの読書習慣の形成について／2 日向地区における森林火災の原因と対応及び今後の課題について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
+     "member": "工藤哲男",
+     "kind": "一般質問",
+     "topic": "地域の少子高齢化、担い手不足の中、行政における町内会の重要性と連携・支援強化について／当町独自の地域特産品を今後どのように企画・生産・加工・商品化・販売していくか",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/",
+     "answerSummary": "町長は町内会を行政を補完し地域と町政をつなぐ中核と位置づけ、加入促進の案内資料作成等に言及。特産品は基幹産業の酪農・畜産を軸に、ふるさと納税返礼品対策とも連動させる考えが議論された（会議録検索で確認できた範囲）。"
     },
     {
-     "member": "舘大樹",
-     "topic": "1 市街化調整区域における冠水対策について／2 新東名高速道路の建設に伴う付け替え道路整備について",
-     "questionSummary": "1 市街化調整区域における冠水対策について／2 新東名高速道路の建設に伴う付け替え道路整備について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
+     "member": "三輪隼平",
+     "kind": "一般質問",
+     "topic": "カナダ・ラコーム市との友好関係の発展と経済交流の可能性",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/"
     },
     {
-     "member": "長嶋一樹",
-     "topic": "1 人事行政について／2 消防行政について",
-     "questionSummary": "1 人事行政について／2 消防行政について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "小沼富夫",
-     "topic": "1 将来負担比率の水準と、今後の財政運営・投資判断について",
-     "questionSummary": "1 将来負担比率の水準と、今後の財政運営・投資判断について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "夛田嚴",
-     "topic": "1 公園整備について／2 胃がん予防のための中学校へのピロリ菌検査について／3 もうかる農業の実現に向けて",
-     "questionSummary": "1 公園整備について／2 胃がん予防のための中学校へのピロリ菌検査について／3 もうかる農業の実現に向けて",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "米谷政久",
-     "topic": "1 危機管理体制の強化について",
-     "questionSummary": "1 危機管理体制の強化について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "大山学",
-     "topic": "1 自治会の課題と今後について",
-     "questionSummary": "1 自治会の課題と今後について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "八島満雄",
-     "topic": "1 2030年義務教育諸学校への学習指導要領改訂について／2 2030年幼稚園教育要領・保育所保育指針・幼保連携型認定こども園教育・保育要領の改訂について",
-     "questionSummary": "1 2030年義務教育諸学校への学習指導要領改訂について／2 2030年幼稚園教育要領・保育所保育指針・幼保連携型認定こども園教育・保育要領の改訂について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "前田秀資",
-     "topic": "1 伊勢原の文化財を守り育てるための施策について",
-     "questionSummary": "1 伊勢原の文化財を守り育てるための施策について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "山田昌紀",
-     "topic": "1 発達障がい児支援の充実と切れ目のない支援体制の構築について／2 地域・民間事業者との連携による防災対策の強化について",
-     "questionSummary": "1 発達障がい児支援の充実と切れ目のない支援体制の構築について／2 地域・民間事業者との連携による防災対策の強化について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "越水崇史",
-     "topic": "1 伊勢原市の戦略を持ったフィルムコミッションの積極的な取組について",
-     "questionSummary": "1 伊勢原市の戦略を持ったフィルムコミッションの積極的な取組について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "安藤玄一",
-     "topic": "1 伊勢原市空家等の適切な管理に関する条例施行後の取組について／2 AI時代の行政運営と議会審査の高度化について",
-     "questionSummary": "1 伊勢原市空家等の適切な管理に関する条例施行後の取組について／2 AI時代の行政運営と議会審査の高度化について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "岸圭介",
-     "topic": "1 PTA入会の意思確認とPTA会費について／2 大山こまの存続と「いせはら独楽チャンピオンシップ」について／3 小学校給食における牛乳の選択について／4 小学校給食の無償化と質について／5 香りによる健康被害の有無を保健調査票の項目に入れることについて／6 道路交通法改正の市民周知について／7 困難な問題を抱える女性への支援について",
-     "questionSummary": "1 PTA入会の意思確認とPTA会費について／2 大山こまの存続と「いせはら独楽チャンピオンシップ」について／3 小学校給食における牛乳の選択について／4 小学校給食の無償化と質について／5 香りによる健康被害の有無を保健調査票の項目に入れることについて／6 道路交通法改正の市民周知について／7 困難な問題を抱える女性への支援について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "川添康大",
-     "topic": "1 学校給食の栄養基準を充足させる給食設計と地産地消による質の向上について／2 AIデマンド交通（オンデマンド交通）による交通不便地域・公共交通空白地域への対応について",
-     "questionSummary": "1 学校給食の栄養基準を充足させる給食設計と地産地消による質の向上について／2 AIデマンド交通（オンデマンド交通）による交通不便地域・公共交通空白地域への対応について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
-    },
-    {
-     "member": "荻野貴文",
-     "topic": "1 いせはらの未来に向けた道の駅について",
-     "questionSummary": "1 いせはらの未来に向けた道の駅について",
-     "answerSummary": "答弁要旨は議会だより第223号（4・5面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
+     "member": "谷郁司",
+     "kind": "一般質問",
+     "topic": "公民館の建替えについて考えを伺う",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/",
+     "answerSummary": "6月・9月会議録での引用によれば、町長・教育長は町の規模に沿った費用対効果と将来を見据えた施設整備を答弁。詳細は3月会議録で要再確認。"
     }
    ],
+   "startDate": "2026-03-10",
+   "endDate": "2026-03-18",
+   "notes": "会議録第2〜4号は直接URLで確認できなかったため、答弁要旨は確認できた範囲に限定しています。",
    "sourceUrls": [
-    "https://www.city.isehara.kanagawa.jp/gikai/docs/2025121700088/"
+    "https://www.rikubetsu.jp/file/contents/3548/26335/R08-03-1.pdf"
+   ]
+  },
+  {
+   "id": "2026-04-24-temp2",
+   "name": "令和8年第2回臨時会",
+   "type": "臨時会",
+   "status": "held",
+   "overview": "一般会計補正予算第1号（4,100万7千円追加し55億5,211万2千円）等3件を審議。",
+   "bills": [
+    {
+     "id": "2026-04-24-temp2-1",
+     "number": "議案第28号",
+     "title": "専決処分の承認を求めることについて",
+     "result": "承認",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26591/R08-04-1.pdf"
+    },
+    {
+     "id": "2026-04-24-temp2-2",
+     "number": "議案第29号",
+     "title": "工事請負契約の締結について",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26591/R08-04-1.pdf"
+    },
+    {
+     "id": "2026-04-24-temp2-3",
+     "number": "議案第30号",
+     "title": "令和8年度陸別町一般会計補正予算（第1号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26591/R08-04-1.pdf"
+    }
    ],
-   "notes": "「代表質疑」という名称の制度は確認できず、会派代表による総括質疑が行われています。答弁要旨は議会だより第223号に一部要約掲載されています。"
+   "questions": [],
+   "startDate": "2026-04-24",
+   "endDate": "2026-04-24",
+   "sourceUrls": [
+    "https://www.rikubetsu.jp/file/contents/3548/26591/R08-04-1.pdf"
+   ]
+  },
+  {
+   "id": "2026-05-08-temp3",
+   "name": "令和8年第3回臨時会",
+   "type": "臨時会",
+   "status": "held",
+   "overview": "補正予算等3件を審議。",
+   "bills": [
+    {
+     "id": "2026-05-08-temp3-1",
+     "number": "議案第31号",
+     "title": "工事請負契約の締結について",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26620/R08-05-1.pdf"
+    },
+    {
+     "id": "2026-05-08-temp3-2",
+     "number": "議案第32号",
+     "title": "町税条例の一部を改正する条例",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26620/R08-05-1.pdf"
+    },
+    {
+     "id": "2026-05-08-temp3-3",
+     "number": "議案第33号",
+     "title": "陸別町国民健康保険税条例の一部を改正する条例",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26620/R08-05-1.pdf"
+    }
+   ],
+   "questions": [],
+   "startDate": "2026-05-08",
+   "endDate": "2026-05-08",
+   "sourceUrls": [
+    "https://www.rikubetsu.jp/file/contents/3548/26620/R08-05-1.pdf"
+   ]
   },
   {
    "id": "2026-06-regular",
    "name": "令和8年6月定例会",
    "type": "定例会",
-   "startDate": "2026-06-03",
-   "endDate": "2026-06-23",
    "status": "held",
-   "overview": "21日間。条例改正・補正予算（第1号）・契約等、意見書2件、陳情4件（採択2・不採択2）、一般質問16人。議会だより第224号に議員別審議状況と一般質問要旨を掲載。",
+   "overview": "条例・補正予算・意見書等15件を審議。一般質問4人（観光、ユニバーサルデザイン、水道経営戦略、官学連携）。",
    "bills": [
     {
      "id": "2026-06-regular-1",
-     "number": "議員提出議案第2号",
-     "title": "地方財政の充実・強化を求める意見書",
-     "result": "可決",
+     "number": "議案第34号",
+     "title": "農業委員会委員の任命について",
+     "result": "同意",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-2",
-     "number": "議員提出議案第3号",
-     "title": "教職員定数改善と教育予算の増額、義務教育費国庫負担制度の堅持・拡充を求める意見書",
-     "result": "可決",
+     "number": "議案第35号",
+     "title": "農業委員会委員の任命について",
+     "result": "同意",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-3",
-     "number": "承認第2号",
-     "title": "専決処分の承認について（伊勢原市税条例の一部を改正する条例）",
-     "result": "承認",
+     "number": "議案第36号",
+     "title": "農業委員会委員の任命について",
+     "result": "同意",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-4",
-     "number": "承認第3号",
-     "title": "専決処分の承認について（伊勢原市国民健康保険税条例の一部を改正する条例）",
-     "result": "承認",
+     "number": "議案第37号",
+     "title": "農業委員会委員の任命について",
+     "result": "同意",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-5",
-     "number": "議案第28号",
-     "title": "伊勢原市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例について",
-     "result": "可決",
+     "number": "議案第38号",
+     "title": "農業委員会委員の任命について",
+     "result": "同意",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-6",
-     "number": "議案第29号",
-     "title": "伊勢原市税条例の一部を改正する条例について",
-     "result": "可決",
+     "number": "議案第39号",
+     "title": "農業委員会委員の任命について",
+     "result": "同意",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-7",
-     "number": "議案第30号",
-     "title": "伊勢原市介護保険条例の一部を改正する条例について",
-     "result": "可決",
+     "number": "議案第40号",
+     "title": "農業委員会委員の任命について",
+     "result": "同意",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-8",
-     "number": "議案第31号",
-     "title": "令和8年度伊勢原市一般会計補正予算（第1号）",
-     "result": "可決",
+     "number": "議案第41号",
+     "title": "農業委員会委員の任命について",
+     "result": "同意",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-9",
-     "number": "議案第32号",
-     "title": "工事請負契約の締結について",
-     "result": "可決",
+     "number": "議案第42号",
+     "title": "農業委員会委員の任命について",
+     "result": "同意",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-10",
-     "number": "議案第33号",
-     "title": "人権擁護委員候補者の推薦について",
+     "number": "議案第43号",
+     "title": "農業委員会委員の任命について",
      "result": "同意",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-11",
-     "number": "議案第34号",
-     "title": "物件供給契約の締結について",
+     "number": "議案第44号",
+     "title": "陸別町福祉住宅条例",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-12",
-     "number": "報告第2号",
-     "title": "令和7年度伊勢原市一般会計継続費繰越計算書の報告について",
-     "result": "報告",
+     "number": "議案第45号",
+     "title": "令和8年度陸別町一般会計補正予算（第2号）",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-13",
-     "number": "報告第3号",
-     "title": "令和7年度伊勢原市一般会計繰越明許費繰越計算書の報告について",
-     "result": "報告",
+     "number": "諮問1",
+     "title": "人権擁護委員候補者の推薦につき意見を求めることについて（芳賀均氏を適任と答申）",
+     "result": "答申",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-14",
-     "number": "報告第4号",
-     "title": "令和7年度伊勢原市一般会計事故繰越し繰越計算書の報告について",
-     "result": "報告",
+     "number": "意見書案1",
+     "title": "ゼロカーボン北海道の実現に資する森林・林業・木材産業施策の充実・強化を求める意見書の提出について",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     },
     {
      "id": "2026-06-regular-15",
-     "number": "報告第5号",
-     "title": "令和7年度伊勢原市公共下水道事業会計予算繰越計算書の報告について",
-     "result": "報告",
+     "number": "発議案2",
+     "title": "議員の派遣について",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
-    },
-    {
-     "id": "2026-06-regular-16",
-     "number": "報告第6号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
-    },
-    {
-     "id": "2026-06-regular-17",
-     "number": "報告第7号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
-    },
-    {
-     "id": "2026-06-regular-18",
-     "number": "報告第8号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
-    },
-    {
-     "id": "2026-06-regular-19",
-     "number": "報告第9号",
-     "title": "令和8年度伊勢原市土地開発公社の事業計画・予算及び資金計画について",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
-    },
-    {
-     "id": "2026-06-regular-20",
-     "number": "報告第10号",
-     "title": "令和8年度一般財団法人伊勢原市事業公社の事業計画及び予算について",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
-    },
-    {
-     "id": "2026-06-regular-21",
-     "number": "報告第11号",
-     "title": "令和7年度伊勢原市土地開発公社の事業報告及び決算について",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
-    },
-    {
-     "id": "2026-06-regular-22",
-     "number": "報告第12号",
-     "title": "令和7年度一般財団法人伊勢原市事業公社の事業報告及び決算について",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
-    },
-    {
-     "id": "2026-06-regular-23",
-     "number": "陳情第1号",
-     "title": "地方財政の充実・強化を求める意見書を国に提出することを求める陳情",
-     "result": "採択",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/file_contents/file_20267293144026_1.pdf"
-    },
-    {
-     "id": "2026-06-regular-24",
-     "number": "陳情第2号",
-     "title": "公立中学校における平和教育及び校外学習の政治的中立性と安全確保を求める陳情",
-     "result": "不採択",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/file_contents/file_20267293144026_1.pdf"
-    },
-    {
-     "id": "2026-06-regular-25",
-     "number": "陳情第3号",
-     "title": "子どもたちに豊かな学びを保障するために、教職員定数改善と教育予算の増額、義務教育費国庫負担制度の堅持・拡充を求める陳情",
-     "result": "採択",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/file_contents/file_20267293144026_1.pdf"
-    },
-    {
-     "id": "2026-06-regular-26",
-     "number": "陳情第4号",
-     "title": "「司法修習生採用選考審査基準」に国籍条項を設けることを求める意見書提出に関する陳情",
-     "result": "不採択",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/file_contents/file_20267293144026_1.pdf"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
     }
    ],
    "questions": [
     {
-     "member": "小沼富夫",
-     "topic": "1 国民保護法上の緊急一時避難施設（シェルター）確保について／2 特別職報酬等審議会について",
-     "questionSummary": "1 国民保護法上の緊急一時避難施設（シェルター）確保について／2 特別職報酬等審議会について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
+     "member": "工藤哲男",
+     "kind": "一般質問",
+     "topic": "「ふるさと銀河線りくべつ鉄道」・「しばれフェスティバル」等の観光産業の今後について",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/",
+     "answerSummary": "体験型ふるさと納税「りくべつ満喫の旅」（3日間で運転体験4コース制覇、コテージ・天文台等、募集時点で応募なし）、道の駅を核とした整備と商工会連携、貯木場跡地活用は国有地で取得困難だが情報収集継続、しばれフェスティバルは寒さを宝とするまちづくりの原点で人間耐寒テスト応募は約460人規模と答弁。"
     },
     {
-     "member": "今野康敏",
-     "topic": "1 「命を守る医療・防災拠点」と「稼ぐ地方創生」の両立について／2 消防車進入困難区域における「命を守る道」の構築と、スタンドパイプを活用した地域防災力の強化について",
-     "questionSummary": "1 「命を守る医療・防災拠点」と「稼ぐ地方創生」の両立について／2 消防車進入困難区域における「命を守る道」の構築と、スタンドパイプを活用した地域防災力の強化について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
+     "member": "渡辺三義",
+     "kind": "一般質問",
+     "topic": "優しい街づくりは、ユニバーサルデザインから",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/",
+     "answerSummary": "道路のユニバーサルデザイン計画は未策定だが歩道整備でバリアフリー化を配慮。町道220路線中歩道45路線、通学路はおおむね完了。町営住宅で手すり・段差解消等を満たすのは56戸で必要戸数は満たすと答弁。福祉ゾーン歩道は現場検証し改善を検討。なお公式一般質問ページの見出しに「渡辺光義」とあるのは誤記とみられ、会議録・議員名簿は渡辺三義。"
     },
     {
-     "member": "長嶋一樹",
-     "topic": "1 農業行政について／2 教育行政について",
-     "questionSummary": "1 農業行政について／2 教育行政について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
+     "member": "谷郁司",
+     "kind": "一般質問",
+     "topic": "陸別簡易水道事業・下水道事業経営戦略（概要版）について伺う",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/",
+     "answerSummary": "管路総延長154.3km、耐用年数40年超は簡易水道約17.5km・営農用水約19.9km、重要管路25.3kmを計画更新。過去5年漏水6件。料金回収率は令和7年度51.3%から令和17年度51.9%目標、改定は上下水道審議会諮問・答申後に住民周知。備荒資金による基金創設は公営企業会計上困難。下水道は交付金重点配分の対象外条件に該当と答弁。"
     },
     {
-     "member": "森尾武史",
-     "topic": "1 伊勢原市立小中学校教職員の働き方改革について",
-     "questionSummary": "1 伊勢原市立小中学校教職員の働き方改革について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "舘大樹",
-     "topic": "1 新たな地域拠点整備推進事業について",
-     "questionSummary": "1 新たな地域拠点整備推進事業について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "大山学",
-     "topic": "1 県央やまなみ協議会について／2 健康施策について",
-     "questionSummary": "1 県央やまなみ協議会について／2 健康施策について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "夛田嚴",
-     "topic": "1 ジビエを活用した観光施策について",
-     "questionSummary": "1 ジビエを活用した観光施策について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "山田昌紀",
-     "topic": "1 本市における福祉と異業種との連携について",
-     "questionSummary": "1 本市における福祉と異業種との連携について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "前田秀資",
-     "topic": "1 伊勢原市の骨格事業の進捗について／2 市の議会対応について",
-     "questionSummary": "1 伊勢原市の骨格事業の進捗について／2 市の議会対応について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "荻野貴文",
-     "topic": "1 いせはらの未来に向けた「薬用植物国内栽培の促進に関する連携協定」締結後の展開について",
-     "questionSummary": "1 いせはらの未来に向けた「薬用植物国内栽培の促進に関する連携協定」締結後の展開について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "八島満雄",
-     "topic": "1 公園愛護会の持続可能な存続の在り方について／2 本市の農業と農地を守るための現状と課題、その対応について",
-     "questionSummary": "1 公園愛護会の持続可能な存続の在り方について／2 本市の農業と農地を守るための現状と課題、その対応について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "米谷政久",
-     "topic": "1 自治会選出指導員（防犯指導員、青少年指導員）の今後の在り方について",
-     "questionSummary": "1 自治会選出指導員（防犯指導員、青少年指導員）の今後の在り方について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "岸圭介",
-     "topic": "1 戦争が近づいている（平和都市宣言・平和教育）／2 成年後見制度について",
-     "questionSummary": "1 戦争が近づいている（平和都市宣言・平和教育）／2 成年後見制度について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "安藤玄一",
-     "topic": "1 オンライン上での問い合わせ・相談機能の充実について／2 高齢者の見守り支援とデジタル技術の活用について",
-     "questionSummary": "1 オンライン上での問い合わせ・相談機能の充実について／2 高齢者の見守り支援とデジタル技術の活用について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "川添康大",
-     "topic": "1 多様性を尊重する教育・啓発の推進について／2 伊勢原駅北口地区再開発事業について",
-     "questionSummary": "1 多様性を尊重する教育・啓発の推進について／2 伊勢原駅北口地区再開発事業について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
-    },
-    {
-     "member": "橋田夏枝",
-     "topic": "1 重度障がい者が地域で安心して暮らし続けるための支援体制について",
-     "questionSummary": "1 重度障がい者が地域で安心して暮らし続けるための支援体制について",
-     "answerSummary": "答弁要旨は議会だより第224号（2・3面）に一部要約掲載。詳細は会議録検索を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
+     "member": "濱田正志",
+     "kind": "一般質問",
+     "topic": "官学連携への考え方について",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/",
+     "answerSummary": "課題に優先順位は設けず総合的に対応。名古屋大学・北大・北見工大・国立環境研究所・国立極地研究所等との社会連携（2012年協定）、天文台観測・出前授業、北見工大の天文学実習（2028年秋頃から、定員55名予定）を紹介。バイオガス余剰熱活用への官学連携も提起された。"
     }
    ],
+   "startDate": "2026-06-02",
+   "endDate": "2026-06-03",
    "sourceUrls": [
-    "https://www.city.isehara.kanagawa.jp/gikai/docs/2026031000152/"
-   ],
-   "notes": "陳情4件（採択2・不採択2）は議会だより第224号で確認できた範囲です。議員別賛否は議会だよりの審議状況表で公表されていますが、確実に読み取れた数値のみ掲載しています。"
+    "https://www.rikubetsu.jp/file/contents/3548/26808/R08-06-1.pdf"
+   ]
   },
   {
    "id": "2026-09-regular",
    "name": "令和8年9月定例会",
    "type": "定例会",
-   "startDate": "2026-08-31",
-   "endDate": "2026-10-05",
    "status": "held",
-   "overview": "36日間。令和7年度決算6件の認定、条例改正、補正予算（第2号）、意見書2件、一般質問15人。9月29日に勝又澄子議員の辞職が許可され現員19人となった。議会だより第225号に議員別審議状況を掲載。",
+   "overview": "令和7年度決算認定7件、水道漏水対応の専決処分、CT装置取得、意見書2件等19件を審議。一般質問4人（社会教育計画、防災、住民サービス）。",
    "bills": [
     {
      "id": "2026-09-regular-1",
-     "number": "議員提出議案第4号",
-     "title": "特別自治市制度の法制化及び推進に対し、慎重で十分な議論を求める意見書",
-     "result": "可決",
+     "number": "議案第46号",
+     "title": "専決処分の承認を求めることについて（令和8年度一般会計補正予算第3号）",
+     "result": "承認",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "7月4日の総配水管路漏水対応。一般会計補正第3号で571万円追加し総額55億1,562万円とした専決処分の承認。"
     },
     {
      "id": "2026-09-regular-2",
-     "number": "議員提出議案第5号",
-     "title": "非核三原則の尊重と堅持を求める意見書",
-     "result": "可決",
+     "number": "議案第47号",
+     "title": "専決処分の承認を求めることについて（令和8年度簡易水道事業会計補正予算第1号）",
+     "result": "承認",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "水道漏水対応に伴う簡易水道事業への571万円繰入等に関する専決処分の承認。"
     },
     {
      "id": "2026-09-regular-3",
-     "number": "議案第35号",
-     "title": "令和7年度伊勢原市一般会計歳入歳出決算の認定について",
-     "result": "認定",
+     "number": "議案第48号",
+     "title": "教育委員会委員の任命について（佐久間則勝氏、任期2026-11-02〜2030-11-01）",
+     "result": "同意",
      "detailStatus": "pending",
-     "summary": "令和7年度一般会計決算は歳入435億3,410万円、歳出416億5,618万円（広報いせはら決算特集）。総括質疑・決算審査委員会を経て認定。",
-     "discussion": "議会だより第225号の議員別審議状況では賛成17・反対1・採決に加わらず1（議長）と読める。反対は川添康大議員。討論要旨は同号・会議録で確認すること。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf"
     },
     {
      "id": "2026-09-regular-4",
-     "number": "議案第36号",
-     "title": "令和7年度伊勢原市国民健康保険事業特別会計歳入歳出決算の認定について",
-     "result": "認定",
+     "number": "議案第49号",
+     "title": "陸別町ふるさと交流センター条例の一部を改正する条例",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "ふるさと交流センター宿泊研修施設の冬期間暖房料を、燃料価格変動に対応し公平な受益者負担とする料金体系へ見直す条例改正。"
     },
     {
      "id": "2026-09-regular-5",
-     "number": "議案第37号",
-     "title": "令和7年度伊勢原市用地取得事業特別会計歳入歳出決算の認定について",
-     "result": "認定",
+     "number": "議案第50号",
+     "title": "令和8年度陸別町一般会計補正予算（第4号）",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf"
     },
     {
      "id": "2026-09-regular-6",
-     "number": "議案第38号",
-     "title": "令和7年度伊勢原市介護保険事業特別会計歳入歳出決算の認定について",
-     "result": "認定",
+     "number": "議案第51号",
+     "title": "令和8年度陸別町国民健康保険事業勘定特別会計補正予算（第1号）",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf"
     },
     {
      "id": "2026-09-regular-7",
-     "number": "議案第39号",
-     "title": "令和7年度伊勢原市後期高齢者医療事業特別会計歳入歳出決算の認定について",
-     "result": "認定",
+     "number": "議案第52号",
+     "title": "令和8年度陸別町国民健康保険直営診療施設勘定特別会計補正予算（第1号）",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf"
     },
     {
      "id": "2026-09-regular-8",
-     "number": "議案第40号",
-     "title": "令和7年度伊勢原市公共下水道事業会計利益の処分及び決算の認定について",
-     "result": "認定",
+     "number": "議案第53号",
+     "title": "令和8年度陸別町介護保険事業勘定特別会計補正予算（第1号）",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf"
     },
     {
      "id": "2026-09-regular-9",
-     "number": "議案第41号",
-     "title": "伊勢原市印鑑条例の一部を改正する条例について",
-     "result": "可決",
+     "number": "議案第54号",
+     "title": "令和7年度陸別町一般会計歳入歳出決算認定について",
+     "result": "認定",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "令和7年度決算認定。一般会計は収入済額51億6,501万412円、支出済額50億3,848万881円。全7会計とも9月15日に認定。"
     },
     {
      "id": "2026-09-regular-10",
-     "number": "議案第42号",
-     "title": "伊勢原市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
-     "result": "可決",
+     "number": "議案第55号",
+     "title": "令和7年度陸別町国民健康保険事業勘定特別会計歳入歳出決算認定について",
+     "result": "認定",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "令和7年度決算認定。一般会計は収入済額51億6,501万412円、支出済額50億3,848万881円。全7会計とも9月15日に認定。"
     },
     {
      "id": "2026-09-regular-11",
-     "number": "議案第43号",
-     "title": "伊勢原市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
-     "result": "可決",
+     "number": "議案第56号",
+     "title": "令和7年度陸別町国民健康保険直営診療施設勘定特別会計歳入歳出決算認定について",
+     "result": "認定",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "令和7年度決算認定。一般会計は収入済額51億6,501万412円、支出済額50億3,848万881円。全7会計とも9月15日に認定。"
     },
     {
      "id": "2026-09-regular-12",
-     "number": "議案第44号",
-     "title": "伊勢原市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
-     "result": "可決",
+     "number": "議案第57号",
+     "title": "令和7年度陸別町介護保険事業勘定特別会計歳入歳出決算認定について",
+     "result": "認定",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "令和7年度決算認定。一般会計は収入済額51億6,501万412円、支出済額50億3,848万881円。全7会計とも9月15日に認定。"
     },
     {
      "id": "2026-09-regular-13",
-     "number": "議案第45号",
-     "title": "令和8年度伊勢原市一般会計補正予算（第2号）",
-     "result": "可決",
+     "number": "議案第58号",
+     "title": "令和7年度陸別町後期高齢者医療特別会計歳入歳出決算認定について",
+     "result": "認定",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "令和7年度決算認定。一般会計は収入済額51億6,501万412円、支出済額50億3,848万881円。全7会計とも9月15日に認定。"
     },
     {
      "id": "2026-09-regular-14",
-     "number": "議案第46号",
-     "title": "工事請負契約の締結について",
-     "result": "可決",
+     "number": "議案第59号",
+     "title": "令和7年度陸別町簡易水道事業会計歳入歳出決算認定について",
+     "result": "認定",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "令和7年度決算認定。一般会計は収入済額51億6,501万412円、支出済額50億3,848万881円。全7会計とも9月15日に認定。"
     },
     {
      "id": "2026-09-regular-15",
-     "number": "議案第47号",
-     "title": "伊勢原市教育委員会委員の任命について",
-     "result": "同意",
+     "number": "議案第60号",
+     "title": "令和7年度陸別町公共下水道事業会計歳入歳出決算認定について",
+     "result": "認定",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "令和7年度決算認定。一般会計は収入済額51億6,501万412円、支出済額50億3,848万881円。全7会計とも9月15日に認定。"
     },
     {
      "id": "2026-09-regular-16",
-     "number": "議案第48号",
-     "title": "市道の認定について",
+     "number": "議案第61号",
+     "title": "財産の取得について（全身用X線CT診断装置一式）",
      "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf",
+     "summary": "全身用X線CT診断装置一式の取得。取得予定価格2,970万円、3社指名競争入札で落札率100%、納期は令和9年3月31日まで。討論なしで可決。"
     },
     {
      "id": "2026-09-regular-17",
-     "number": "報告第13号",
-     "title": "令和7年度伊勢原市一般会計継続費精算報告書の報告について",
-     "result": "報告",
+     "number": "議案第62号",
+     "title": "令和8年度陸別町一般会計補正予算（第5号）",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf"
     },
     {
      "id": "2026-09-regular-18",
-     "number": "報告第14号",
-     "title": "令和7年度決算に基づく健全化判断比率の報告について",
-     "result": "報告",
+     "number": "意見書案2",
+     "title": "国土強靱化に資する社会資本整備等に関する意見書の提出について",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf"
     },
     {
      "id": "2026-09-regular-19",
-     "number": "報告第15号",
-     "title": "令和7年度伊勢原市公共下水道事業会計決算に基づく資金不足比率の報告について",
-     "result": "報告",
+     "number": "意見書案3",
+     "title": "備蓄米水準の早期回復を求め、生食用ジャガイモの輸入解禁を行わないことを求める意見書の提出について",
+     "result": "可決",
      "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
-    },
-    {
-     "id": "2026-09-regular-20",
-     "number": "報告第16号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
-    },
-    {
-     "id": "2026-09-regular-21",
-     "number": "報告第17号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
-    },
-    {
-     "id": "2026-09-regular-22",
-     "number": "報告第18号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
-    },
-    {
-     "id": "2026-09-regular-23",
-     "number": "報告第19号",
-     "title": "専決処分の報告について（伊勢原市印鑑条例の一部を改正する条例）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
-    },
-    {
-     "id": "2026-09-regular-24",
-     "number": "陳情第5号",
-     "title": "奥山再生に関する陳情",
-     "result": "不採択",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/file_contents/file_202610294113354_1.pdf"
-    },
-    {
-     "id": "2026-09-regular-25",
-     "number": "陳情第7号",
-     "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める陳情（議会だより表記）",
-     "result": "不採択",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/file_contents/file_202610294113354_1.pdf"
-    },
-    {
-     "id": "2026-09-regular-26",
-     "number": "陳情第9号",
-     "title": "消費税率を一律5％以下への引下げを求める意見書を国に提出することを求める陳情（議会だより表記）",
-     "result": "不採択",
-     "detailStatus": "pending",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/file_contents/file_202610294113354_1.pdf"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf"
     }
    ],
    "questions": [
     {
-     "member": "小沼富夫",
-     "topic": "1 災害時井戸水協力の家について／2 文化会館改修事業について",
-     "questionSummary": "1 災害時井戸水協力の家について／2 文化会館改修事業について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
+     "member": "工藤哲男",
+     "kind": "一般質問",
+     "topic": "第10期陸別町社会教育計画と社会体育・スポーツ教育関連施設の運用と今後の計画",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/",
+     "answerSummary": "教育長は第10期に施設更新計画を入れなかった理由を、プール改修遅延・建築費高騰・第9期計画が財政計画と未調整の提案だった反省とし、教育施設長寿命化計画を見直して実現性を高めると答弁。スケートリンク・サッカー場移設は提案段階で関係団体と未協議、学校周辺への集約が望ましいとの認識。体育館床は専門家診断の時期を含め財政と相談。"
     },
     {
-     "member": "舘大樹",
-     "topic": "1 個人宅の防犯カメラ設置に対する助成について",
-     "questionSummary": "1 個人宅の防犯カメラ設置に対する助成について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
+     "member": "中村佳代子",
+     "kind": "一般質問",
+     "topic": "災害時の避難はいつ、どこに",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/",
+     "answerSummary": "7月12日大雨は13:51レベル3、14:42レベル4、14:46避難所開設、17地区999世帯1635人に避難指示、3世帯6名避難、18:40閉鎖。避難先はまずタウンホール（自家発電、毛布110枚・灯油ストーブ30台・ガスストーブ40台・小型発電機5台）。公式LINE等SNSは6月に検討会議設置（職員12名、2回開催）。避難行動要支援者約50名中個別避難計画14件。災害協定18件、ハイヤーは委託契約で活用可能。"
     },
     {
-     "member": "長嶋一樹",
-     "topic": "1 新たな財源の確保に向けた取組について／2 第3次伊勢原市環境基本計画について",
-     "questionSummary": "1 新たな財源の確保に向けた取組について／2 第3次伊勢原市環境基本計画について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
+     "member": "谷郁司",
+     "kind": "一般質問",
+     "topic": "異常気象大雨による安全安心な町としての防災対策について伺う",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/",
+     "answerSummary": "緑町孤立を避ける早期避難、空振りを恐れない避難指示、排水路清掃（国道は開発局、道道は振興局、町道は町がパトロール・通報で対応）を議論。町長は見逃しより空振りを許容する覚悟と、誰一人取り残さない防災を答弁。"
     },
     {
-     "member": "森尾武史",
-     "topic": "1 伊勢原市の税収入を高めるエリア整備と企業誘致について",
-     "questionSummary": "1 伊勢原市の税収入を高めるエリア整備と企業誘致について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "安藤玄一",
-     "topic": "1 AI・DXを活用した行政事務改革について／2 防災・災害対応におけるAI活用について",
-     "questionSummary": "1 AI・DXを活用した行政事務改革について／2 防災・災害対応におけるAI活用について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "米谷政久",
-     "topic": "1 環境施策について／2 消防本部・消防署本署庁舎整備事業について",
-     "questionSummary": "1 環境施策について／2 消防本部・消防署本署庁舎整備事業について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "大山学",
-     "topic": "1 文化会館の改修事業と効率的な行政運営の考え方について",
-     "questionSummary": "1 文化会館の改修事業と効率的な行政運営の考え方について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "荻野貴文",
-     "topic": "1 いせはらの未来に向けた市民活動の情報発信支援について／2 いせはらの未来に向けた大山の未来像について",
-     "questionSummary": "1 いせはらの未来に向けた市民活動の情報発信支援について／2 いせはらの未来に向けた大山の未来像について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "前田秀資",
-     "topic": "1 伊勢原の強味「地域文化」を活かしたまちづくりについて",
-     "questionSummary": "1 伊勢原の強味「地域文化」を活かしたまちづくりについて",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "山田昌紀",
-     "topic": "1 市長の政治姿勢について",
-     "questionSummary": "1 市長の政治姿勢について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "越水崇史",
-     "topic": "1 人口減少社会における人を呼び込む政策について／2 文化会館改修と公共施設の将来像について",
-     "questionSummary": "1 人口減少社会における人を呼び込む政策について／2 文化会館改修と公共施設の将来像について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "川添康大",
-     "topic": "1 公共施設使用料の見直しと「受益者負担」の考え方について／2 災害関連死を防ぐ避難所環境の整備について／3 加齢性難聴者への補聴器購入費助成制度の創設について",
-     "questionSummary": "1 公共施設使用料の見直しと「受益者負担」の考え方について／2 災害関連死を防ぐ避難所環境の整備について／3 加齢性難聴者への補聴器購入費助成制度の創設について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "岸圭介",
-     "topic": "1 小学校給食における牛乳の廃棄について／2 不登校の児童・生徒が増えている／3 ひきこもり支援に関する調査について／4 香害（化学物質過敏症）の方への合理的配慮／5 伊勢原市新型インフルエンザ等対策行動計画について／6 こども誰でも通園制度の利用状況／7 産後ケア事業の利用状況",
-     "questionSummary": "1 小学校給食における牛乳の廃棄について／2 不登校の児童・生徒が増えている／3 ひきこもり支援に関する調査について／4 香害（化学物質過敏症）の方への合理的配慮／5 伊勢原市新型インフルエンザ等対策行動計画について／6 こども誰でも通園制度の利用状況／7 産後ケア事業の利用状況",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "八島満雄",
-     "topic": "1 伊勢原市空家等の適切な管理に関する条例について／2 空き家抑制策の推進について／3 空き家の利活用について",
-     "questionSummary": "1 伊勢原市空家等の適切な管理に関する条例について／2 空き家抑制策の推進について／3 空き家の利活用について",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
-    },
-    {
-     "member": "橋田夏枝",
-     "topic": "1 デジタル社会の中で子どもたちの育ちを守るには",
-     "questionSummary": "1 デジタル社会の中で子どもたちの育ちを守るには",
-     "answerSummary": "答弁要旨は議会だより第225号に一部要約掲載。詳細は会議録・録画配信を参照。個別答弁の転記は未実施。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
+     "member": "濱田正志",
+     "kind": "一般質問",
+     "topic": "住民サービスの向上と地域間格差の是正について",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/",
+     "answerSummary": "マイナンバーカード保有率76.9%（8月末）、基幹20事務の標準化完了（管内7町村）、水道スマートメーターは先進事例。SNS活用は検討会議で検討中。母子手帳アプリ、保育所連絡アプリ「ルクミー」で紙廃止。AI導入で月数十時間削減と答弁。デジタルとアナログ併用が前提。"
     }
    ],
+   "startDate": "2026-09-08",
+   "endDate": "2026-09-16",
+   "notes": "会期決定時は9月17日までの10日間でしたが、実際は9月16日に閉会しました。",
    "sourceUrls": [
-    "https://www.city.isehara.kanagawa.jp/gikai/docs/2026062200026/"
+    "https://www.rikubetsu.jp/file/contents/3548/27185/R08-09-1.pdf"
+   ]
+  },
+  {
+   "id": "2026-10-05-temp4",
+   "name": "令和8年第4回臨時会",
+   "type": "臨時会",
+   "status": "held",
+   "overview": "一般会計補正予算等1件を審議。",
+   "bills": [
+    {
+     "id": "2026-10-05-temp4-1",
+     "number": "議案第63号",
+     "title": "令和8年度陸別町一般会計補正予算（第6号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27243/R08-10-1.pdf"
+    }
    ],
-   "notes": "陳情3件（いずれも不採択）は議会だより第225号で確認できた範囲で、確認できなかった陳情は未収録の可能性があります。令和7年度一般会計決算は賛成17・反対1で認定されました。"
+   "questions": [],
+   "startDate": "2026-10-05",
+   "endDate": "2026-10-05",
+   "sourceUrls": [
+    "https://www.rikubetsu.jp/file/contents/3548/27243/R08-10-1.pdf"
+   ]
+  },
+  {
+   "id": "2026-11-30-temp5",
+   "name": "令和8年第5回臨時会",
+   "type": "臨時会",
+   "status": "held",
+   "overview": "給与・議員報酬条例改正を含む補正予算等8件を審議。会議録は未掲載のため質疑・討論は入れていない。",
+   "bills": [
+    {
+     "id": "2026-11-30-temp5-1",
+     "number": "議案第64号",
+     "title": "職員の給与に関する条例の一部を改正する条例",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27443/R08-11-1.pdf"
+    },
+    {
+     "id": "2026-11-30-temp5-2",
+     "number": "議案第65号",
+     "title": "特別職の職員の給与に関する条例の一部を改正する条例",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27443/R08-11-1.pdf"
+    },
+    {
+     "id": "2026-11-30-temp5-3",
+     "number": "議案第66号",
+     "title": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27443/R08-11-1.pdf"
+    },
+    {
+     "id": "2026-11-30-temp5-4",
+     "number": "議案第67号",
+     "title": "会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27443/R08-11-1.pdf"
+    },
+    {
+     "id": "2026-11-30-temp5-5",
+     "number": "議案第68号",
+     "title": "令和8年度陸別町一般会計補正予算（第7号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27443/R08-11-1.pdf"
+    },
+    {
+     "id": "2026-11-30-temp5-6",
+     "number": "議案第69号",
+     "title": "令和8年度陸別町国民健康保険直営診療施設勘定特別会計補正予算（第2号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27443/R08-11-1.pdf"
+    },
+    {
+     "id": "2026-11-30-temp5-7",
+     "number": "議案第70号",
+     "title": "令和8年度陸別町簡易水道事業会計補正予算（第2号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27443/R08-11-1.pdf"
+    },
+    {
+     "id": "2026-11-30-temp5-8",
+     "number": "議案第71号",
+     "title": "令和8年度陸別町公共下水道事業会計補正予算（第1号）",
+     "result": "可決",
+     "detailStatus": "pending",
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27443/R08-11-1.pdf"
+    }
+   ],
+   "questions": [],
+   "startDate": "2026-11-30",
+   "endDate": "2026-11-30",
+   "notes": "議決結果は公式掲載済みですが、会議録は2026年12月13日時点で確認できていません。",
+   "sourceUrls": [
+    "https://www.rikubetsu.jp/file/contents/3548/27443/R08-11-1.pdf"
+   ]
   },
   {
    "id": "2026-12-regular",
    "name": "令和8年12月定例会",
    "type": "定例会",
-   "startDate": "2026-11-30",
-   "endDate": "2026-12-21",
-   "status": "ongoing",
-   "overview": "22日間、開催中（2026-12-12時点）。議案第49〜60号・報告第20〜25号は12月7日の議案審議を経て結果公表済み。一般質問16人は12月15〜17日予定、最終日12月21日。議会だより・会議録は未公表。",
+   "status": "held",
+   "overview": "補正予算等9件を審議。一般質問3人の通告項目を掲載。会議録は未掲載のため答弁要旨は入れていない。",
    "bills": [
     {
      "id": "2026-12-regular-1",
-     "number": "議案第49号",
-     "title": "伊勢原市職員の給与に関する条例等の一部を改正する条例について",
+     "number": "議案第72号",
+     "title": "十勝圏複合事務組合規約の変更について",
      "result": "可決",
      "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27530/R08-12-1.pdf"
     },
     {
      "id": "2026-12-regular-2",
-     "number": "議案第50号",
-     "title": "伊勢原市特別職員の給与に関する条例の一部を改正する条例について",
+     "number": "議案第73号",
+     "title": "陸別町保健センター条例の一部を改正する条例",
      "result": "可決",
      "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27530/R08-12-1.pdf"
     },
     {
      "id": "2026-12-regular-3",
-     "number": "議案第51号",
-     "title": "伊勢原市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+     "number": "議案第74号",
+     "title": "陸別町家庭的保育事業等の設備及び運営の基準に関する条例及び陸別町乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例",
      "result": "可決",
      "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27530/R08-12-1.pdf"
     },
     {
      "id": "2026-12-regular-4",
-     "number": "議案第52号",
-     "title": "伊勢原市税条例の一部を改正する条例について",
+     "number": "議案第75号",
+     "title": "陸別町公共下水道条例の一部を改正する条例",
      "result": "可決",
      "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27530/R08-12-1.pdf"
     },
     {
      "id": "2026-12-regular-5",
-     "number": "議案第53号",
-     "title": "伊勢原市国民健康保険条例の一部を改正する条例について",
+     "number": "議案第76号",
+     "title": "令和8年度陸別町一般会計補正予算（第8号）",
      "result": "可決",
      "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27530/R08-12-1.pdf"
     },
     {
      "id": "2026-12-regular-6",
-     "number": "議案第54号",
-     "title": "伊勢原市下水道条例の一部を改正する条例について",
+     "number": "議案第77号",
+     "title": "令和8年度陸別町国民健康保険直営診療施設勘定特別会計補正予算（第3号）",
      "result": "可決",
      "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27530/R08-12-1.pdf"
     },
     {
      "id": "2026-12-regular-7",
-     "number": "議案第55号",
-     "title": "伊勢原市火災予防条例の一部を改正する条例について",
+     "number": "議案第78号",
+     "title": "令和8年度陸別町介護保険事業勘定特別会計補正予算（第2号）",
      "result": "可決",
      "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27530/R08-12-1.pdf"
     },
     {
      "id": "2026-12-regular-8",
-     "number": "議案第56号",
-     "title": "令和8年度伊勢原市一般会計補正予算（第3号）",
+     "number": "発議案3",
+     "title": "陸別町議会会議規則の一部を改正する規則",
      "result": "可決",
      "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27530/R08-12-1.pdf"
     },
     {
      "id": "2026-12-regular-9",
-     "number": "議案第57号",
-     "title": "令和8年度伊勢原市国民健康保険事業特別会計補正予算（第1号）",
+     "number": "発議案4",
+     "title": "陸別町議会の個人情報の保護に関する条例の一部を改正する条例",
      "result": "可決",
      "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
-    },
-    {
-     "id": "2026-12-regular-10",
-     "number": "議案第58号",
-     "title": "令和8年度伊勢原市介護保険事業特別会計補正予算（第1号）",
-     "result": "可決",
-     "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
-    },
-    {
-     "id": "2026-12-regular-11",
-     "number": "議案第59号",
-     "title": "令和8年度伊勢原市後期高齢者医療事業特別会計補正予算（第1号）",
-     "result": "可決",
-     "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
-    },
-    {
-     "id": "2026-12-regular-12",
-     "number": "議案第60号",
-     "title": "令和8年度伊勢原市公共下水道事業会計補正予算（第1号）",
-     "result": "可決",
-     "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
-    },
-    {
-     "id": "2026-12-regular-13",
-     "number": "報告第20号",
-     "title": "専決処分の報告について（伊勢原市景観条例の一部を改正する条例）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
-    },
-    {
-     "id": "2026-12-regular-14",
-     "number": "報告第21号",
-     "title": "専決処分の報告について（損害賠償の額の決定）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
-    },
-    {
-     "id": "2026-12-regular-15",
-     "number": "報告第22号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
-    },
-    {
-     "id": "2026-12-regular-16",
-     "number": "報告第23号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
-    },
-    {
-     "id": "2026-12-regular-17",
-     "number": "報告第24号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
-    },
-    {
-     "id": "2026-12-regular-18",
-     "number": "報告第25号",
-     "title": "専決処分の報告について（損害賠償の額の決定及び和解）",
-     "result": "報告",
-     "detailStatus": "pending",
-     "discussion": "12月7日の本会議・議案審議を経て、審議案件ページ（12月7日更新）で結果が公表済み。会期は12月21日まで継続中。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
+     "sourceUrl": "https://www.rikubetsu.jp/file/contents/3548/27530/R08-12-1.pdf"
     }
    ],
    "questions": [
     {
-     "member": "夛田嚴",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
+     "member": "工藤哲男",
+     "kind": "一般質問",
+     "topic": "陸別町農林推進協議会の組織運営と事業／バイオガスプラントの今後と余剰熱の利用の研究に関して",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/"
     },
     {
-     "member": "舘大樹",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
+     "member": "渡辺三義",
+     "kind": "一般質問",
+     "topic": "防犯カメラ設置による安全な街づくり／庁舎内へのデジタル掲示板の整備について／これまでの町政の成果と今後の発展に向けて",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/"
     },
     {
-     "member": "今野康敏",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "森尾武史",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "小沼富夫",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "米谷政久",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "大山学",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "山田昌紀",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "前田秀資",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "長嶋一樹",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "八島満雄",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "川添康大",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "越水崇史",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "荻野貴文",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "安藤玄一",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
-    },
-    {
-     "member": "岸圭介",
-     "topic": "（質問項目は公式一般質問表PDF掲載済みだが本調査では取得できず未確認）",
-     "questionSummary": "12月15〜17日に一般質問予定。発言順は割り振り予定表による。",
-     "answerSummary": "未開催（2026-12-12時点）。答弁は未公表。",
-     "sourceUrl": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
+     "member": "濱田正志",
+     "kind": "一般質問",
+     "topic": "陸別の観光資源を活用した町づくり",
+     "sourceUrl": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/"
     }
    ],
+   "startDate": "2026-12-08",
+   "endDate": "2026-12-09",
+   "notes": "議決結果と一般質問通告項目は公式掲載済みですが、会議録は2026年12月13日時点で確認できていません。",
    "sourceUrls": [
-    "https://www.city.isehara.kanagawa.jp/gikai/docs/2026100500026/"
-   ],
-   "notes": "会期中（11月30日〜12月21日）。議案第49〜60号・報告第20〜25号は12月7日の議案審議を経て結果が公表されています。一般質問16人は12月15〜17日予定で、質問項目は公式一般質問表に掲載されていますが本サイトでは未確認のため推測で書いていません。会議録・議会だよりは未公表です。"
+    "https://www.rikubetsu.jp/file/contents/3548/27530/R08-12-1.pdf"
+   ]
   },
   {
-   "id": "2027-03-regular",
+   "id": "2027-03-regular-planned",
    "name": "令和9年3月定例会",
    "type": "定例会",
    "status": "upcoming",
-   "notes": "令和8年度内の会期ですが、2026年12月12日時点で公式日程は未公表のため、開催予定としてのみ触れ、資料は掲載していません。",
+   "overview": "開催予定としてのみ触れ、資料は入れていません。",
    "bills": [],
-   "questions": [],
-   "sourceUrls": [
-    "https://www.city.isehara.kanagawa.jp/gikai/categories/bunya/meeting/"
-   ]
+   "questions": []
   }
  ],
  "members": [
   {
-   "name": "大垣真一",
-   "role": "議長",
-   "faction": "いせはら為成会"
+   "name": "久保広幸",
+   "faction": "無所属",
+   "note": "議席8番・当選3回",
+   "role": "議長"
   },
   {
-   "name": "橋田夏枝",
-   "role": "副議長",
-   "faction": "いせはら未来会議"
+   "name": "中村佳代子",
+   "faction": "無所属",
+   "note": "議席5番・当選3回・総務、産業、議運",
+   "role": "副議長"
   },
   {
-   "name": "舘大樹",
-   "role": "議員",
-   "faction": "いせはら為成会"
+   "name": "濱田正志",
+   "faction": "無所属",
+   "note": "議席1番・当選1回・総務、産業、議運"
   },
   {
-   "name": "越水崇史",
-   "role": "議員",
-   "faction": "いせはら為成会"
+   "name": "三輪隼平",
+   "faction": "無所属",
+   "note": "議席2番・当選2回・産業、総務、議運（議会運営委員長）"
   },
   {
-   "name": "大山学",
-   "role": "議員",
-   "faction": "いせはら為成会"
+   "name": "渡辺三義",
+   "faction": "無所属",
+   "note": "議席3番・当選3回・総務、産業、議運"
   },
   {
-   "name": "長嶋一樹",
-   "role": "議員",
-   "faction": "いせはら為成会"
+   "name": "工藤哲男",
+   "faction": "無所属",
+   "note": "議席4番・当選1回・総務、産業、議運"
   },
   {
-   "name": "八島満雄",
-   "role": "議員",
-   "faction": "いせはら為成会"
-  },
-  {
-   "name": "米谷政久",
-   "role": "議員",
-   "faction": "志政会"
-  },
-  {
-   "name": "小沼富夫",
-   "role": "議員",
-   "faction": "志政会"
-  },
-  {
-   "name": "前田秀資",
-   "role": "議員",
-   "faction": "志政会"
-  },
-  {
-   "name": "夛田嚴",
-   "role": "議員",
-   "faction": "志政会"
-  },
-  {
-   "name": "安藤玄一",
-   "role": "議員",
-   "faction": "いせはら未来会議"
-  },
-  {
-   "name": "森尾武史",
-   "role": "議員",
-   "faction": "いせはら未来会議"
-  },
-  {
-   "name": "今野康敏",
-   "role": "議員",
-   "faction": "公明党いせはら"
-  },
-  {
-   "name": "中山真由美",
-   "role": "議員",
-   "faction": "公明党いせはら"
-  },
-  {
-   "name": "川添康大",
-   "role": "議員",
-   "faction": "日本共産党伊勢原市会議員団"
-  },
-  {
-   "name": "山田昌紀",
-   "role": "議員",
-   "faction": "進風会"
-  },
-  {
-   "name": "荻野貴文",
-   "role": "議員",
-   "faction": "進風会"
-  },
-  {
-   "name": "岸圭介",
-   "role": "議員",
-   "faction": "庶民"
+   "name": "谷郁司",
+   "faction": "日本共産党",
+   "note": "議席6番・当選6回・総務、産業"
   }
  ],
- "memberNote": "定数20人・現員19人（議長 大垣真一、副議長 橋田夏枝）。勝又澄子議員が2026年9月29日に辞職許可され、欠員1となっています。会派は公式議員名簿の表記によります。",
+ "memberNote": "定数8人・現員7人（議長 久保広幸、副議長 中村佳代子）。議席7番は欠番です。任期は令和5年5月1日〜令和9年4月30日。",
  "sources": [
   {
-   "label": "伊勢原市議会公式サイト：定例会・臨時会 一覧（公式）",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/categories/bunya/meeting/"
+   "label": "陸別町議会公式サイト：令和8年 議決結果",
+   "url": "https://www.rikubetsu.jp/gikai/giketu_kekka/R08/"
   },
   {
-   "label": "伊勢原市議会公式サイト：1月臨時会 審議案件",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012000089/"
+   "label": "陸別町議会公式サイト：令和8年 一般質問",
+   "url": "https://www.rikubetsu.jp/gikai/ippanshitsumon/R08/"
   },
   {
-   "label": "伊勢原市議会公式サイト：3月定例会 審議案件",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026020500014/"
+   "label": "陸別町議会公式サイト：議員紹介",
+   "url": "https://www.rikubetsu.jp/gikai/giin_syoukai/"
   },
   {
-   "label": "伊勢原市議会公式サイト：6月定例会 審議案件",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026052600010/"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/gikai/kousei/"
   },
   {
-   "label": "伊勢原市議会公式サイト：9月定例会 審議案件",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026081900020/"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/gikai/kaigiroku/"
   },
   {
-   "label": "伊勢原市議会公式サイト：12月定例会 審議案件",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026111600036/"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/gikai/kaigiroku/R08/"
   },
   {
-   "label": "伊勢原市議会公式サイト：1月臨時会 日程",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2025121800030/"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/file/contents/3547/26494/No.1(R08.01.23).pdf"
   },
   {
-   "label": "伊勢原市議会公式サイト：3月定例会 日程",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2025121700088/"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/file/contents/3547/26709/No.1(R08.04.24).pdf"
   },
   {
-   "label": "伊勢原市議会公式サイト：6月定例会 日程",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026031000152/"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/file/contents/3547/26769/No.1(R08.05.08).pdf"
   },
   {
-   "label": "伊勢原市議会公式サイト：9月定例会 日程",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026062200026/"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/file/contents/3547/26897/No.2(R08.06.03).pdf"
   },
   {
-   "label": "伊勢原市議会公式サイト：12月定例会 日程",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026100500026/"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/file/contents/3547/27328/No.1(R08.09.08).pdf"
   },
   {
-   "label": "伊勢原市議会公式サイト：一般質問表 一覧",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/file/contents/3547/27320/No.2(R08.09.09).pdf"
   },
   {
-   "label": "伊勢原市議会公式サイト：3月定例会 一般質問表",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_20262194164116_1.pdf"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/file/contents/3547/27321/No.3(R08.09.15).pdf"
   },
   {
-   "label": "伊勢原市議会公式サイト：6月定例会 一般質問表",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202664416618_1.pdf"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/file/contents/3547/27322/No.4(R08.09.16).pdf"
   },
   {
-   "label": "伊勢原市議会公式サイト：9月定例会 一般質問表",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2024020800035/file_contents/file_202692317027_1.pdf"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/file/contents/3547/27323/No.1(R08.10.05).pdf"
   },
   {
-   "label": "伊勢原市議会公式サイト：議会だより 令和8年 一覧",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/"
-  },
-  {
-   "label": "伊勢原市議会公式サイト：議会だより第223号",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/file_contents/file_20264304164937_1.pdf"
-  },
-  {
-   "label": "伊勢原市議会公式サイト：議会だより第224号",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/file_contents/file_20267293144026_1.pdf"
-  },
-  {
-   "label": "伊勢原市議会公式サイト：議会だより第225号",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026012200014/file_contents/file_202610294113354_1.pdf"
-  },
-  {
-   "label": "伊勢原市議会公式サイト：議員辞職に関する公式資料",
-   "url": "https://www.city.isehara.kanagawa.jp/gikai/docs/2026090800120/"
-  },
-  {
-   "label": "伊勢原市議会公式サイト：当初予算に関する公式資料",
-   "url": "https://www.city.isehara.kanagawa.jp/mayors_room/docs/2026021700031/"
-  },
-  {
-   "label": "伊勢原市議会公式サイト：3月定例会 会議録",
-   "url": "https://www.city.isehara.kanagawa.dbsr.jp/index.php/9056725?Template=view&VoiceType=all&DocumentID=1856"
-  },
-  {
-   "label": "伊勢原市議会公式サイト：6月定例会 会議録",
-   "url": "https://www.city.isehara.kanagawa.dbsr.jp/index.php/7244500?Template=view&VoiceType=all&DocumentID=1879"
+   "label": "陸別町議会公式サイト：公式資料",
+   "url": "https://www.rikubetsu.jp/gikai/sonota/"
   }
  ]
 }

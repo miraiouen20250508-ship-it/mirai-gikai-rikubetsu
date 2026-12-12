@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
-  keywords: [SITE_NAME, "伊勢原市議会", "議案", "一般質問", "審議結果"],
+  keywords: [SITE_NAME, "陸別町議会", "議案", "一般質問", "審議結果"],
   icons: {
     icon: "/img/logo.svg",
     apple: "/img/logo.svg",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
       {
         url: "/ogp.jpg",
         width: 1200,
-        height: 400,
-        alt: "大山と伊勢原の田園を描いた生成AI画像",
+        height: 630,
+        alt: "雪原と天文台、オーロラを描いた生成AI画像",
       },
     ],
   },
@@ -56,7 +56,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   // フォークガイドライン: 本家の primary カラー（#2aa693）は使わない
-  themeColor: "#1d4e89",
+  themeColor: "#173a5e",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

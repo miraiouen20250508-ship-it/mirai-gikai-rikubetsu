@@ -9,7 +9,7 @@ export default function AboutPage() {
     <article>
       <h1>このサイトについて</h1>
       <p>
-        「{SITE_NAME}」は、伊勢原市議会公式サイトの資料をもとに、
+        「{SITE_NAME}」は、陸別町議会公式サイトの資料をもとに、
         個人が非公式に運営するサイトです。{DISCLAIMER}
       </p>
       <h2>掲載内容</h2>
@@ -42,7 +42,7 @@ export default function AboutPage() {
       <h2>出典と派生元</h2>
       <p>
         資料の出典は
-        <a href={EXTERNAL_LINKS.OFFICIAL_COUNCIL}>伊勢原市議会 公式サイト</a>
+        <a href={EXTERNAL_LINKS.OFFICIAL_COUNCIL}>陸別町議会 公式サイト</a>
         です。本サイトはオープンソースの
         <a href={EXTERNAL_LINKS.UPSTREAM_REPO}>みらい議会</a>
         （フォーク元）を改変したもので、本家の

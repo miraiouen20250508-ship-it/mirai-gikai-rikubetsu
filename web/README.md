@@ -1,4 +1,4 @@
-# web（みらい議会＠伊勢原市）
+# web（みらい議会＠陸別町）
 
 Next.js アプリ本体。詳細はリポジトリ直下の README.md を参照。
 Vercel の Root Directory はこの `web` ディレクトリ。

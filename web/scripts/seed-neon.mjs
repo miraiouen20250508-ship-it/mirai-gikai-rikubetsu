@@ -37,7 +37,7 @@ for (const statement of schema.split(";")) {
 // サイト全体データ
 await sql`
   INSERT INTO site_data (id, data, updated_at)
-  VALUES ('isehara', ${JSON.stringify(seed)}::jsonb, now())
+  VALUES ('rikubetsu', ${JSON.stringify(seed)}::jsonb, now())
   ON CONFLICT (id) DO UPDATE SET data = EXCLUDED.data, updated_at = now()
 `;
 
