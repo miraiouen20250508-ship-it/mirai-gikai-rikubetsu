@@ -20,7 +20,7 @@ export const OFFICIAL_COUNCIL_URL =
   "https://www.rikubetsu.jp/";
 
 /** 最終更新日と次回更新予定日（3週間ごとの確認に合わせる） */
-export const LAST_UPDATED = "2026年12月13日";
+export const LAST_UPDATED = "2026年12月20日";
 export const NEXT_UPDATE = "2027年1月3日";
 
 export const DISCLAIMER =
