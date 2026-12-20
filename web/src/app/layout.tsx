@@ -1,16 +1,12 @@
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
-import { Noto_Sans_JP } from "next/font/google";
 import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SITE_DESCRIPTION, SITE_NAME } from "@/config/site";
 
-const notoSansJP = Noto_Sans_JP({
-  variable: "--font-noto-sans-jp",
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
-});
+// フォントは端末標準のゴシック体を使う。ビルド時の外部フォント取得
+// （next/font/google）に依存すると、取得失敗で本番ビルドが落ちるため。
 
 const siteUrl =
   process.env.NEXT_PUBLIC_WEB_URL ??
@@ -62,7 +58,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="ja">
-      <body className={`${notoSansJP.variable} font-sans`}>
+      <body className="font-sans">
         <a href="#main" className="skip-link">
           本文へスキップ
         </a>
